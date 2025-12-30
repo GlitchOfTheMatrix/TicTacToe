@@ -3,7 +3,7 @@ import GameBoard from "./Components/GameBoard.jsx";
 import { useState } from "react";
 import Logs from "./Components/Logs.jsx";
 import { WINNING_COMBINATIONS } from "../winning-combinations.js";
-import GameOver from "./Components/gameOver.jsx";
+import GameOver from "./Components/GameOver.jsx";
 
 const initialGameBoard = [
   [null, null, null],
